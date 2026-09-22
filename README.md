@@ -17,23 +17,6 @@ The current work focuses on the **computer-vision / CNN component**, because the
 
 ---
 
-## Current Status
-
-| Component | Status |
-|---|---|
-| CNN image classification | Completed |
-| Dataset preparation | Completed |
-| Training/validation evaluation | Completed |
-| Independent holdout evaluation | Completed |
-| Training and loss curves | Included |
-| Confusion matrix | Included as CSV |
-| Classification report | Included |
-| Reproducible training script | Included |
-| Original Arduino hardware | Not currently available |
-| Original CNN source code | Not recovered |
-| Trained model file | Not included in repository |
-
----
 
 ## Dataset
 
