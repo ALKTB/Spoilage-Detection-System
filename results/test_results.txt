@@ -1,0 +1,23 @@
+MEAT FRESHNESS CNN TEST RESULTS
+============================================================
+
+Training uses Adam with a reduced initial learning rate, gradient clipping, ReduceLROnPlateau, and EarlyStopping.
+The reported test metrics are from the restored best validation-loss weights.
+
+Test Loss: 0.054751
+Test Accuracy: 0.979452
+Test Accuracy Percentage: 97.95%
+
+Confusion Matrix:
+[[175   3]
+ [  3 111]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       Fresh     0.9831    0.9831    0.9831       178
+     Spoiled     0.9737    0.9737    0.9737       114
+
+    accuracy                         0.9795       292
+   macro avg     0.9784    0.9784    0.9784       292
+weighted avg     0.9795    0.9795    0.9795       292

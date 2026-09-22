@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       Fresh     0.9831    0.9831    0.9831       178
+     Spoiled     0.9737    0.9737    0.9737       114
+
+    accuracy                         0.9795       292
+   macro avg     0.9784    0.9784    0.9784       292
+weighted avg     0.9795    0.9795    0.9795       292

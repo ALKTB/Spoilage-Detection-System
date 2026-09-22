@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets
+dataset/
+data_meatfresh_binary/
+data/
+*.zip
+
+# Trained models
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+
+# TensorFlow
+checkpoint/
+checkpoints/
+
+# Local experiment outputs
+run_outputs/
+run_outputs_*/
+logs/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
