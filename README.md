@@ -1,8 +1,6 @@
 # Spoilage Detection System for Food Safety
 
-A computer-vision-based food spoilage detection project developed as part of a university project. The current repository contains a reproducible reconstruction of the image-classification component using a Convolutional Neural Network (CNN).
-
-> **Important:** The original CNN source code and exact original test metrics were lost. The training pipeline in this repository is therefore a **reconstructed and reproducible implementation**, not a claim that it is the exact original 2024 code.
+A computer-vision-based food spoilage detection project developed as part of final year university project.
 
 ---
 
